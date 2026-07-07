@@ -1,22 +1,13 @@
-# List of materials and isotopes
-internals = {
-    "Cu"     :  ["Co57","Co58","Mn54","Co60", "Cs137", "K40", "Th232", "U238_early", "U238_late"],
-    "PCu"    : ["Co60", "Cs137", "K40", "Th232", "U238_early", "U238_late"],
-    "Pb"     : ["Pb210", "Ra226", "Th228", "Th232", "U238_early", "U238_late"],
-    "PE"     : ["Co60", "K40", "Pb210", "Ra226", "Th228", "Th232", "U238_early", "U238_late"],
-    "PEext"  : ["Co60", "K40", "Pb210", "Ra226", "Th228", "Th232", "U238_early", "U238_late"],
-    "RomanPb":["K40", "Pb210", "Ra226", "Th228"],
-    "MuMetal": ["Co58", "Co60", "Cs137", "K40", "Th232", "U238_early", "U238_late"],
-    "Ti"     : ["K40", "Th232", "U238_early", "U238_late"],
-    "SSi"    : ["Ac228", "Bi214", "Co60", "Cs137", "K40", "Pb210", "Pb212", "Pb214", "Tl208"],
-}
-
-rock_gammas = ["K40", "Th232", "U238"]
-concrete_gammas = ["K40", "Th232", "U238"]
-
-# Rock neutrons (no isotope)
-rock_neutrons = True
+# List of specific simulations to run
+# Format: (macro_path, output_prefix)
+simulations = [
+    ("PEExt_Bor_macs/LSM_Neutron_10M_0mm.mac"   , "Neutrons_Bor_0mm"),
+    ("PEExt_Bor_macs/LSM_Neutron_10M_10mm.mac"  , "Neutrons_Bor_10mm"),
+    ("PEExt_Bor_macs/LSM_Neutron_10M_25mm.mac"  , "Neutrons_Bor_25mm"),
+    ("PEExt_Bor_macs/LSM_Neutron_10M_50mm.mac"  , "Neutrons_Bor_50mm"),
+    ("PEExt_Bor_macs/LSM_Neutron_10M_100mm.mac" , "Neutrons_Bor_100mm"),
+    ("PEExt_Bor_macs/LSM_Neutron_10M_150mm.mac" , "Neutrons_Bor_150mm"),
+]
 
 # Bias options
-bias_options = ["on"]
- 
+bias_options = ["off"]
